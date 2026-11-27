@@ -1,0 +1,6 @@
+{
+  "name": "estudio-ia",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "@fal-ai/client": "^1.0.0", "express": "^4.19.0" }
+}
